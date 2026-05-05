@@ -1,0 +1,22 @@
+# GitHub Pages / Jekyll 最小配置
+title: Legal
+description: Privacy policies and terms for apps by Jerry Zhang.
+theme: minima
+permalink: pretty
+
+# 不进站点的目录
+exclude:
+  - README.md
+  - _template/
+  - Gemfile
+  - Gemfile.lock
+
+# minima 主题里不展示的部分
+minima:
+  social_links: []
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: page
