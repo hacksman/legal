@@ -62,4 +62,3 @@ If we make material changes, we will update the "Last updated" date above and no
 ## 9. Contact us
 
 - Email: [funblessu@gmail.com](mailto:funblessu@gmail.com)
-- Website: [https://snapsafe.app](https://snapsafe.app)

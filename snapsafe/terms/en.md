@@ -42,7 +42,7 @@ All code, design, copy, and branding (including but not limited to the name and 
 
 ## 6. Changes and termination
 
-We reserve the right to update, modify, or discontinue any part of the App at any time. Existing "Lifetime Unlock" purchases will remain valid until that feature is fully discontinued. If the App is removed from the App Store, we will announce in advance at [snapsafe.app](https://snapsafe.app).
+We reserve the right to update, modify, or discontinue any part of the App at any time. Existing "Lifetime Unlock" purchases will remain valid until that feature is fully discontinued. If the App is removed from the App Store, we will announce in advance via the App Store listing or an in-app notice.
 
 ## 7. Governing law
 
@@ -51,4 +51,3 @@ These terms are governed by the laws of the People's Republic of China, excludin
 ## 8. Contact
 
 - Email: [funblessu@gmail.com](mailto:funblessu@gmail.com)
-- Website: [https://snapsafe.app](https://snapsafe.app)

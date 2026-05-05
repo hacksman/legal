@@ -42,7 +42,7 @@ permalink: /snapsafe/terms/
 
 ## 6. 服务变更与终止
 
-我们保留随时更新、修改或停止本 App 部分或全部功能的权利。已购买的"终身解锁"权益将在功能停止前继续有效；如本 App 整体下架，我们将提前在 [snapsafe.app](https://snapsafe.app) 公告。
+我们保留随时更新、修改或停止本 App 部分或全部功能的权利。已购买的"终身解锁"权益将在功能停止前继续有效；如本 App 整体下架，我们将通过 App Store 商店页或 App 内通知提前告知。
 
 ## 7. 适用法律
 
@@ -51,4 +51,3 @@ permalink: /snapsafe/terms/
 ## 8. 联系方式
 
 - 邮箱：[funblessu@gmail.com](mailto:funblessu@gmail.com)
-- 网站：[https://snapsafe.app](https://snapsafe.app)

@@ -62,4 +62,3 @@ SnapSafe 不针对 13 岁以下儿童设计，也不会有意收集任何用户�
 ## 9. 联系我们
 
 - 邮箱：[funblessu@gmail.com](mailto:funblessu@gmail.com)
-- 网站：[https://snapsafe.app](https://snapsafe.app)

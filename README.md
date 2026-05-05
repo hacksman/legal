@@ -30,4 +30,4 @@ bundle exec jekyll serve
 
 ## 自定义域名（可选）
 
-把 `legal.snapsafe.app`（或别的）CNAME 到 `hacksman.github.io`，然后在仓库根目录加一个 `CNAME` 文件，内容写域名，push。
+如果以后有自己的域名，把一个子域 CNAME 到 `hacksman.github.io`，然后在仓库根目录加一个 `CNAME` 文件，内容写域名，push 即可生效。
